@@ -33,8 +33,8 @@
 #define FIELD_NAME        "VIT Chennai Test Field"
 
 // WiFi CONFIGURATION
-const char* WIFI_SSID = "OmNama";         // CHANGE THIS
-const char* WIFI_PASSWORD = "kdm@1234";   // CHANGE THIS
+const char* WIFI_SSID = "Akshay";         // CHANGE THIS
+const char* WIFI_PASSWORD = "akshay123";   // CHANGE THIS
 
 // WEATHER API
 const char* WEATHER_API_KEY = "f8754949a66d817b6dd1e957e280d137";  // CHANGE THIS
